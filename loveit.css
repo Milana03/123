@@ -2,11 +2,11 @@
 
 :root {
 
-	--base-background-color: основной цвет;
+	--base-background-color: #17fc03;
 
-	--base-text-color: цвет шрифта;
+	--base-text-color: #fc0398;
 
-	--reflection: цвет рефлексов;
+	--reflection: #03fcb1;
 
 }
 
